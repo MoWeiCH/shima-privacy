@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>拾码 · 网页二维码扫描器 — 隐私政策 | Shima Privacy Policy</title>
+<meta name="description" content="了解拾码如何在本机识别二维码、处理临时画面、使用浏览器权限和保存外观偏好。">
+<meta name="referrer" content="no-referrer">
+<style>
+:root{color-scheme:light dark;--bg:#f9fafc;--fg:#141924;--secondary:#515e70;--line:#d8dfe9;--accent:#1053c3}
+@media(prefers-color-scheme:dark){:root{--bg:#101217;--fg:#f0f2f8;--secondary:#b0bbcc;--line:#323947;--accent:#8fbaff}}
+*{box-sizing:border-box}body{margin:auto;max-width:790px;padding:0 clamp(21px,6vw,55px) 64px;background:var(--bg);color:var(--fg);font:16px/1.85 system-ui,"Microsoft YaHei",sans-serif;overflow-wrap:anywhere}
+header,b{display:flex;align-items:center;gap:10px}header{justify-content:space-between;border-bottom:1px solid var(--line);padding:24px 0}svg{width:36px}b{font-size:22px}a{color:var(--accent);text-underline-offset:4px}h1{font-size:clamp(34px,5vw,46px);letter-spacing:-.04em;margin:38px 0 0;line-height:1.35}h2{font-size:20px;margin:31px 0 4px;line-height:1.5}p,ul{color:var(--secondary);margin:6px 0}ul{padding-left:1.3em}strong{color:var(--fg)}.lead{font-size:19px;line-height:1.7;color:var(--fg);margin:25px 0;border-left:3px solid var(--accent);padding-left:18px}small{color:var(--secondary)}article+article{margin-top:56px;padding-top:30px;border-top:1px solid var(--line)}code{color:var(--fg);font-size:.95em}
+</style></head>
+<body><header><b><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <rect x="1" y="1" width="30" height="30" rx="7" fill="#151515" stroke="#fff" stroke-width="1.5"/>
+  <path d="M7 12V8a1 1 0 0 1 1-1h4m8 0h4a1 1 0 0 1 1 1v4m0 8v4a1 1 0 0 1-1 1h-4m-8 0H8a1 1 0 0 1-1-1v-4" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M11 11h4v4h-4zm6 0h4v4h-4zm-6 6h4v4h-4zm6 0h2v2h-2zm2 2h2v2h-2z" fill="white"/>
+</svg> 拾码</b><a href="#en" lang="en">English</a></header>
+<main><article id="zh">
+<h1>隐私政策</h1>
+<small>拾码 · 网页二维码扫描器　v1.2.0<br>更新日期：2026 年 12 月 20 日</small>
+<p class="lead">二维码在你的设备上识别。拾码不上传或保存截图，也不建立扫描历史。使用时无需注册账号。</p>
+<h2>扫描时会读取什么？</h2>
+<p>打开扩展弹窗时，拾码会临时获取当前标签页可见区域的画面，检查当前页能读取的图片与画布，包括部分屏幕外已加载的图片。它会在本机处理像素、元素的位置与标识信息，用于识别、去重、展示结果和定位原码。拾码还会检查当前标签页的网址，判断页面是否支持扫描以及扫描对象是否已变化。</p>
+<p>使用框选扫描时，Chrome 会先提供当前可见区域的画面，其中可能包含选框外的信息。拾码在内存中裁切，只将选区交给解码器。画面、二维码缩略图、解码内容和位置仅供本次操作使用，不写入扩展的持久存储。拾码不会持续监控页面。</p>
+<h2>你可以控制哪些操作？</h2>
+<p>二维码中可能含有登录信息、无线网络密码等敏感内容。请先核对完整结果。只有你选择复制时，拾码才会将内容写入系统剪贴板。拾码不会读取剪贴板。剪贴板历史和跨设备同步由你的系统设置决定。</p>
+<p>拾码不会自动访问二维码内的网址。只有你主动打开网页链接时，浏览器才会访问目标网站，届时适用该网站的隐私政策。</p>
+<h2>扩展为什么需要这些权限？</h2>
+<ul><li><code>activeTab</code>　你主动调用时临时访问当前标签页，检查网址并获取可见画面。</li>
+<li><code>scripting</code>　在当前页面运行扩展自带的脚本，读取可用图像、显示选框与结果、滚动并高亮原码。</li>
+<li><code>storage</code>　仅在本机保存跟随系统、浅色或深色的外观偏好。你可以重新选择跟随系统，卸载扩展可清除本地偏好。卸载不会清除系统剪贴板。</li></ul>
+<h2>数据使用和共享</h2>
+<p>拾码不向开发者或第三方发送用户数据，不出售或共享扫描内容，不使用广告、分析或追踪服务。代码和解码组件均随扩展提供。拾码对用户数据的使用遵循 <a href="https://developer.chrome.com/docs/webstore/program-policies/user-data">Chrome 应用商店用户数据政策</a>，包括有限使用要求。</p>
+<h2>更新与联系</h2>
+<p>处理方式发生变化时，我们会在此更新说明和日期。如有问题，请通过 Chrome 应用商店中「拾码 · 网页二维码扫描器」详情页的开发者联系方式联系。无需发送真实二维码或敏感内容。</p>
+<p>本政策页独立于扩展。浏览本页时，托管服务可能处理提供网页所需的常规访问日志。扩展不会向本页发送扫描数据。</p>
+</article>
+<article lang="en" id="en"><a href="#zh">简体中文</a>
+<h1>Privacy policy</h1>
+<small>Shima (拾码) · Web QR scanner v1.2.0 · Updated December 20, 2026</small>
+<p class="lead">Shima decodes QR codes on your device. It does not upload or save screenshots or keep a scan history. No account is required.</p>
+<h2>What does a scan access?</h2>
+<p>Opening the popup temporarily captures the visible part of the active tab. Shima also checks accessible images and canvases on the page, including some already loaded outside the viewport. It processes pixels, element identifiers and positions locally to decode, deduplicate, display and locate codes. It checks the current tab URL to determine whether scanning is supported and whether the target has changed.</p>
+<p>For a region scan, Chrome supplies the entire visible viewport, which may contain information outside the selection. Shima crops it in memory and sends only the selection to the local decoder. Frames, previews, results and coordinates are used for the current operation and are never written to persistent extension storage. Shima does not continuously monitor pages.</p>
+<h2>Your choices</h2>
+<p>QR codes may contain sensitive information, including login details or Wi-Fi passwords. Review results before copying. Shima writes to the system clipboard only when you choose to copy. It never reads the clipboard. Your system may retain or sync clipboard entries.</p>
+<p>Shima does not automatically visit decoded URLs. If you choose to open a web link, your browser contacts the destination and its privacy policy applies.</p>
+<h2>Permissions and retention</h2>
+<ul><li><code>activeTab</code> temporarily grants access to the current tab after invocation to check the URL and capture the visible page.</li><li><code>scripting</code> runs bundled scripts to inspect accessible images, display selection and results, and scroll to and highlight a code.</li><li><code>storage</code> saves only your appearance preference locally. You can switch back to the system theme or uninstall Shima to remove the setting. Uninstalling does not clear your clipboard.</li></ul>
+<h2>Data use and sharing</h2>
+<p>Shima sends no user data to the developer or third parties, never sells or shares scan data and uses no advertising, analytics or tracking services. All code and the decoder are bundled. Shima complies with the <a href="https://developer.chrome.com/docs/webstore/program-policies/user-data">Chrome Web Store User Data Policy</a>, including the Limited Use requirements.</p>
+<h2>Updates and contact</h2>
+<p>Changes will appear here with a revised date. For questions, use the developer contact on the Chrome Web Store listing for 拾码 · 网页二维码扫描器. Please omit sensitive information and real QR codes.</p>
+<p>This page is hosted separately. Its host may process standard request logs to serve the page. No scan data is sent here by the extension.</p></article></main></body></html>
